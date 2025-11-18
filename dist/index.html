@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockfuse Labs - Homepage</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="shortcut icon" href="./image/blockfuse-logo-BgIWHfHT.png" type="image/x-icon">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body
+    class="bg-[#0f0f10] font-roboto text-white transition-colors duration-500 relative overflow-x-hidden lg:pb-7 pb-10">
+
+    <header class="fixed inset-x-0 top-4 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="bg-bf-surface/90 backdrop-blur-sm rounded-xl shadow-lg flex items-center justify-between gap-4 p-3">
+                <div class="flex items-center gap-3">
+                    <img src="./image/blockfuse-logo-BgIWHfHT.png" alt="logo" class="w-10 h-10" />
+                    <nav class="hidden lg:block">
+                        <ul class="flex items-center gap-6 text-sm text-gray-200">
+                            <li><a class="text-purple-400 font-semibold hover:text-purple-500" href="#">Home</a></li>
+                            <li><a href="#">About us</a></li>
+                            <li><a href="#">Team</a></li>
+                            <li><a href="#">Boot Camp</a></li>
+                            <li><a href="#">Events</a></li>
+                            <li><a href="#">Alumni</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Open source</a></li>
+                            <li><a href="#">Contact us</a></li>
+                            <li><a href="#">Faucet</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="hidden lg:flex items-center gap-3">
+                    <button class="bg-black border border-purple-600 text-white px-4 py-2 rounded">Donate</button>
+                    <button
+                        class="bg-gradient-to-r from-purple-600 to-purple-800 text-white px-4 py-2 rounded-md flex items-center gap-2">
+                        Apply now <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <button id="modeToggle" class="p-2 bg-white/10 rounded-full hover:bg-white/20 transition">
+                        <i id="themeIcon" class="fa-solid fa-sun text-yellow-400"></i>
+                    </button>
+
+                    <!-- Mobile menu button -->
+                    <button id="menuToggle" class="lg:hidden p-2 text-2xl" aria-label="menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="lg:hidden mt-3 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 hidden">
+            <div class="bg-bf-surface/95 rounded-xl p-4 space-y-3 border border-white/10">
+                <ul class="flex flex-col gap-2 text-center text-gray-200">
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Home</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">About us</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Team</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Boot Camp</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Events</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Alumni</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Blog</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Open source</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Contact us</a></li>
+                    <li><a href="#" class="block py-2 hover:text-purple-400">Faucet</a></li>
+                </ul>
+                <div class="pt-2">
+                    <button
+                        class="w-full bg-gradient-to-r from-purple-600 to-purple-400 text-white px-4 py-2 rounded-md">Apply
+                        now</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BACKGROUND DECORATION -->
+    <section>
+        <img src="./image/zigzag-q2OLhjMn.svg" alt=""
+            class="absolute mx-auto lg:top-0 top-[10pc] lg:w-[50pc] w-[20pc] left-1/2 -translate-x-1/2 opacity-80">
+        <div class="">
+            <p
+                class="absolute lg:top-[10pc] top-[13pc]  lg:px-0 px-[4pc]  text-5xl md:left-[14pc] text-center lg:left-[12pc] lg:text-[4pc] font-semibold ">
+                Unlock the future with <span class="text-purple-500">Blockchain</span></p>
+            <p id="pT"
+                class="absolute lg:top-[17pc] top-[24pc] text-center text-[23px] lg:left-[4pc] lg:px-[21pc] text-gray-300">
+                Transform your skills and career with comprehensive training designed to lead the digital revolution</p>
+            <button
+                class="absolute lg:top-[23pc] top-[33pc] left-16 lg:left-[36pc] lg:w-[16pc] h-[2.5pc] w-[18pc] px-3 lg:py-0.5 py-1 bg-gradient-to-r lg:p-3 from-purple-700 to-purple-400">Explore
+                our bootcamps <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <!-- body start -->
+    <section class="">
+        <p class="text-gray-500 lg:top-[60pc] top-[40pc] lg:px-[28pc] text-xl text-start mx-auto absolute px-10">At
+            Blockfuse Labs, we see education as a journey. Whether you're new to blockchain or an experienced developer,
+            we offer resources, expert instructors,and tools for every stage of your growth.</p>
+        <div class="lg:ml-[14pc]">
+            <img src="./image/download (12).svg" alt=""
+                class="lg:w-[10pc] absolute w-[4pc] lg:top-[67pc] top-[53pc] lg:left-[12pc] left-5">
+            <img src="./image/Frame-10-AmuGo1Ak.png" alt=""
+                class="w-[80%] mx-auto absolute lg:top-[71pc] lg:left-[9pc] left-9 top-[55pc]">
+        </div>
+    </section>
+
+    <section class="lg:pt-[119pc] text-lg pt-[70pc]">
+        <p id="ha" class="text-center font-semibold text-3xl">Our History</p>
+        <section class="lg:flex lg:gap-7 lg:ml-[6pc] ml-11 lg:mt-[5pc] mt-10">
+            <div id="history"
+                class="border pb-4 border-purple-600 md:mx-auto bg-black p-2 lg:ml-0 -ml-[10px] lg:w-[31pc] w-[21.1pc] lg:pb-5">
+                <p style="background-image: url('./image/web3-bg-DsK_wXrN.jpeg'); text-align: center; background-repeat: no-repeat;"
+                    class="font-semibold text-xl bg-cover lg:h-[10pc] lg:w-[30pc] w-[20pc] h-[8pc] lg:pt-[4pc]">Software
+                    Engineering Bootcamp (Web2 Track)</p>
+                <p class="lg:px-10 px-3   lg:mt-5 mt-3">At Blockfuse Labs, we're not just teaching code — we're shaping
+                    engineers ready for the future. Start your journey from zero to advanced with hands-on training in:
+                    <br> JavaScript for full-stack web development, Python for automation and AI, Rust for tooling,
+                    infrastructure, and high-performance systems, Vim for ultra-fast development workflows You'll built
+                    real-world projects, gain in-demand skills, and graduate with the confidence to tackle any tech
+                    stack — or even transition into Web3.
+                </p>
+                <button
+                    class="text-center lg:ml-[9pc] mt-6  ml-[1pc] bg-gradient-to-r lg:mt-24 from-purple-600 to-purple-400 lg:w-[13pc] w-[18pc] h-[3pc] lg:h-[2pc]">Enrol
+                    <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div id="history2"
+                class="lg:mt-0 mt-3 pb-4 border border-purple-600 md:mx-auto bg-black p-2 lg:ml-0 -ml-[10px] w-[21.1pc] lg:w-[31.1pc] lg:pb-5">
+                <p style="background-image: url('./image/web3-bg-DsK_wXrN.jpeg'); text-align: center; background-repeat: no-repeat;"
+                    class="font-semibold text-xl bg-cover lg:h-[10pc] h-[8pc] lg:w-[30pc] w-[20pc] lg:pt-[4pc]">Web3
+                    Track</p>
+                <p class="lg:px-10 px-3 lg:mt-5 mt-3">This program is designed for skilled programmers who want to dive
+                    into blockchain development and build the future of Web3. If you have a strong programming
+                    background and are ready to take on the world of smart contracts and decentralized applications,
+                    this is for you!</p>
+                <button
+                    class="text-center lg:ml-[9pc] ml-[1pc] mt-6  lg:mt-[13.4pc] bg-gradient-to-r from-purple-600 to-purple-400 lg:w-[13pc] lg:h-[2pc]  w-[18pc]  h-[3pc]">Enrol
+                    <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+    </section>
+
+    <section class="lg:pb-0 pb-8">
+        <p class="font-semibold text-2xl text-center lg:text-3xl mt-10 lg:mt-20">More Than Just the Basics</p>
+        <section class="lg:grid lg:grid-cols-2 lg:grid-rows-2 mt-20 lg:ml-10 lg:gap-8">
+
+            <div class="lg:px-0 px-5">
+
+                <section class="lg:flex lg:px-0 px-5">
+
+                    <img src="./image/globe.svg" alt="" class="">
+
+                    <section id="basics" class="lg:mt-0 mt-2">
+                        <div class="lg:ml-3 mt-2">
+                            <p class="text-2xl">REAL WORLD EXPERIENCE</p>
+                            <div class="flex">
+                                <p class="lg:flex text-start lg:w-fit  lg:text-[16px]">Apply your skills to solve
+                                    real-world
+                                    problems and see
+                                    immediate results.</p>
+                                <img src="./image/download (1).svg" alt="" class="">
+                            </div>
+                    </section>
+
+                </section>
+                <div
+                    class="h-[1px] w-[325px] lg:ml-0 ml-5  lg:w-[604px] bg-gradient-to-r from-purple-500 to-pink-500 mt-2">
+                </div>
+            </div>
+            </div>
+
+            <div class="lg:px-0 px-6 lg:mt-0 mt-7">
+                <section class="lg:flex lg:px-0 px-5">
+                    <img src="./image/point.svg" alt="" class="">
+                    <section class="">
+                        <div class="lg:ml-3 lg:mt-0 mt-2">
+                            <p class="text-2xl">INTERACTIVE LEARNING</p>
+                            <div class="flex">
+                                <p class="lg:flex lg:text-[16px] lg:w-fit">Engage actively with hands-on activities that
+                                    bring concepts
+                                    to life.</p>
+                                <img src="./image/download (1).svg" alt="" class="lg:ml-5">
+                            </div>
+                        </div>
+                    </section>
+                </section>
+                <div
+                    class="h-[1px] lg:w-[585px]  w-[325px] lg:ml-0 ml-5 bg-gradient-to-r from-purple-500 to-pink-500 mt-2">
+                </div>
+            </div>
+
+            <div class="lg:px-0 px-6 lg:mt-0 mt-7">
+
+                <section class="lg:flex lg:px-0 px-lg:px-0 px-5">
+                    <img src="./image/pencil.svg" alt="" class="">
+                    <section class="">
+                        <div class="lg:ml-3 lg:mt-0 mt-2">
+                            <p class="text-2xl">HANDS-ON LEARNING</p>
+                            <div class="flex">
+                                <p class="lg:text-[16px]">Dive into projects and learn by doing, transforming theory
+                                    into practice.
+                                </p>
+                                <img src="./image/download (1).svg" alt="" class="lg:ml-2">
+                            </div>
+                        </div>
+                    </section>
+                </section>
+                <div
+                    class="h-[1px] w-[325px] lg:ml-0 ml-5 lg:w-[603.3px] bg-gradient-to-r from-purple-500 to-pink-500 mt-2">
+                </div>
+            </div>
+
+            <div class="lg:px-0 px-6 lg:mt-0 mt-7">
+                <section class="lg:flex lg:px-0 px-5">
+                    <img src="./image/iconics.svg" alt="" class="">
+                    <section class="lg:mt-0 mt-2">
+                        <div class="lg:ml-3">
+                            <p class="text-2xl">COLLABORATIVE LEARNING</p>
+                            <div class="flex">
+                                <p class="lg:text-[16px]">Collaborate with peers to share insight and tackle challenges
+                                    together.
+                                </p>
+                                <img src="./image/download (1).svg" alt="" class="">
+                            </div>
+                        </div>
+                    </section>
+                </section>
+                <div
+                    class="h-[1px] w-[325px] lg:ml-0 ml-5 lg:w-[589px] bg-gradient-to-r from-purple-500 to-pink-500 mt-2">
+                </div>
+        </section>
+    </section>
+
+
+    <main id="journey" class="bg-[#201F24] lg:py-10 py-10 lg:mt-14">
+        <p id="jrnH" class="text-center text-3xl font-semibold lg:mt-10">Our Journey</p>
+        <section class="lg:grid lg:grid-cols-3 gap-5 lg:space-y-0 mt-9 space-y-11 lg:px-20 lg:py-10 lg:mt-10 px-6">
+
+            <!-- The Leap -->
+            <div id="leap"
+                class="bg-black lg:px-7 lg:py-5 border border-purple-500 lg:h-[22pc] leading-[1.8em] px-4 py-5 relative">
+                <!-- Circle icon -->
+                <div class="w-8 h-8 bg-purple-500 rounded-full absolute lg:top-9 top-5 lg:left-6 left-4"></div>
+
+                <p class="text-white text-2xl font-semibold lg:ml-9 lg:mt-3 ml-11">The Leap</p>
+                <p class="lg:mt-4 mt-2 text-lg text-justify">Blockfuse Labs was established with a mission to
+                    empower
+                    developers through both remote and onsite training. Our primary agenda is to build a sustainable
+                    blockchain economy by fostering innovation, technical expertise, and community development across
+                    Africa and beyond.</p>
+            </div>
+
+            <!-- Our Today -->
+            <div id="today"
+                class="bg-black lg:px-7 lg:py-5 border border-purple-500 text-white lg:h-[22pc] leading-[1.8em] px-4 py-5 relative">
+                <div class="w-8 h-8 bg-purple-500 rounded-full absolute lg:top-8 top-5 lg:left-6 left-4"></div>
+                <p id="tText" class="text-2xl font-semibold lg:mt-3 lg:ml-9 ml-11">Our Today</p>
+                <p class="lg:mt-3 mt-2 text-lg text-justify">Today, Blockfuse Labs stands as a beacon of
+                    blockchain
+                    education, offering cutting-edge courses that cover everything from basic blockchain principles to
+                    advanced development, helping learners master the future of technology.</p>
+            </div>
+
+            <!-- Our Tomorrow -->
+            <div iomorrow"
+                class="bg-black lg:px-7 lg:py-5 border border-purple-500 lg:h-[22pc] leading-[1.8em] px-4 py-5 relative">
+                <div class="w-8 h-8 bg-purple-500 rounded-full absolute lg:top-7 top-5 lg:left-6 left-4"></div>
+                <p class="text-white text-2xl lg:mt-2 font-semibold lg:ml-9 ml-11">Our Tomorrow</p>
+                <p class="lg:mt-4 mt-2 text-lg lg:text-start text-justify">As we look to the future, we aim to expand
+                    our reach
+                    and
+                    impact, continually adapting to the evolving needs of the blockchain ecosystem. Our commitment is to
+                    provide unmatched training and comprehensive support to blockchain enthusiasts across Africa
+                    and beyond.</p>
+            </div>
+        </section>
+        <p class="text-xl font-semibold text-center text-white lg:mt-14 mt-6">Start Your Journey Today</p>
+        <button
+            class="text-center mx-auto flex items-center gap-2 mt-2 lg:mt-2 px-10 lg:px-16 py-2 bg-gradient-to-r from-purple-600 to-purple-400 text-white">
+            Join Our Community <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </main>
+
+
+
+
+    <section class="slider-section relative bg-[#0f0f10] py-10">
+        <div class="slider-container max-w-7xl mx-auto">
+
+            <!-- Slide 1 -->
+            <div class="slide">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row lg:h-[15pc] bg-black border border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <!-- Height increased here to h-80 -->
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc] h-auto md:h-auto">
+                        <img src="./image/luckify.jpg" alt="Luckify David Gyang" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white lg:pt-2 p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">11/21/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Luckify</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            BlockfuseLabs is the best </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row lg:h-[15pc]  bg-black border border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <!-- Height increased here to h-80 -->
+                    <div class="testimonial-image flex-shrink-0 md:w-56 lg:h-[15pc]  w-full h-80 md:h-auto">
+                        <img src="./image/kingley kefs.jpg" alt="Kinsgley Kefas" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">10/15/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Kinsgley Gbutemu Kefas</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            Learning at Blockfuse Labs has been a transformative experience. The hands-on projects gave
+                            me confidence in real-world blockchain applications. The mentors at Blockfuse Labs are
+                            industry experts who provided invaluable support and insights every step of the way.
+                            Blockfuse Labs has been the perfect launchpad for my Web3 journey, and I couldn't be more
+                            grateful!
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black lg:h-[15pc]  border border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <!-- Height increased here to h-80 -->
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full h-80 lg:h-[15pc]  md:h-auto">
+                        <img src="./image/filibu.jpg" alt="filibus" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">09/01/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Filibus Yilrit Dimka</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            Learning at Blockfuse Lab has been an incredibly enriching experience. As a beginner in
+                            blockchain technology, the structured curriculum and hands-on approach have provided me with
+                            a solid foundation in the Web3 ecosystem.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black border lg:h-[15pc]  border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <div class="testimonial-image flex-shrink-0 md:w-56 lg:h-[15pc]  w-full h-80 md:h-auto">
+                        <img src="./image/emmanuel doji.jpg" alt="Emmanuel Doji" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">08/22/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Emmanuel Doji</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            My experience at Blockfuse Labs has transformed the way I approach development. The
+                            knowledge I've gained here has been invaluable, making the learning journey both challenging
+                            and rewarding. I highly recommend Blockfuse Labs to anyone looking to transition into web2
+                            or web3 development.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black border lg:h-[15pc]  border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <div class="testimonial-image flex-shrink-0 md:w-56 lg:h-[15pc]  w-full h-80 md:h-auto">
+                        <img src="./image/jethro.jpg" alt="Jethro Lopwus" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">07/11/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Jethro Lopwuse</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            Blockfuse Labs provided the perfect environment to grow my technical skills. The focus on
+                            open source contributions and real projects made all the difference in my job search.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row lg:h-[15pc]  bg-black border border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc] h-80 md:h-auto">
+                        <img src="./image/shaibu uleimn.jpg" alt="Maria Garcia" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">06/05/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Shaaibu Suleiman</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            Blockfuse Labs has taught me far more than just building — it’s shown me the value of
+                            teamwork, collaboration, and creative problem-solving within a truly supportive community.
+                            The energy at Blockfuse Labs is contagious, constantly driving us to push our limits. The
+                            results speak for themselves, with each project and skill learned being a testament to the
+                            incredible environment they’ve
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row lg:h-[15pc]  bg-black border border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc]  h-80 md:h-auto">
+                        <img src="./image/valentine kefa.jpg" alt="Alex Johnson" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">05/30/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Valentine Kefas Kasuwa</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            My experience at Blockfuse labs, for the past months I learn a lot, because for someone like
+                            me who never code before, is really a privilege to be at Blockfuse labs to learn and
+                            interact with great minds. And we have great tutors who want to see us progressing.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black border lg:h-[15pc]  border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc]  h-80 md:h-auto">
+                        <img src="./image/namban.jpg" alt="Chris Williams" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">04/19/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Samuel Nanbam Luka</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            My experience at Blockfuse labs, for the past months I learn a lot, because for someone like
+                            me who never code before, is really a privilege to be at Blockfuse labs to learn and
+                            interact with great minds. And we have great tutors who want to see us progressing.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black border lg:h-[15pc]  border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc]  h-80 md:h-auto">
+                        <img src="./image/clement aymond.jpg" alt="Chris Williams" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">04/19/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Clement Raymond</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            Blockfuse Labs not only taught me how to code, but also how to think critically and
+                            problem-solve like a true programmer. The lessons are interactive and provide opportunities
+                            for hands-on learning, which really helped me understand the theory in practice. The small
+                            class sizes allowed for more personalized attention from the instructors, and the community
+                            of fellow. </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- slide 10 -->
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black border lg:h-[15pc]  border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <!-- Height increased here to h-80 -->
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc]  h-80 md:h-auto">
+                        <img src="./image/Ch3fdev.jpg" alt="Chris Williams" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">04/19/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Ch3fdev</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            It's been an awesome time. Though I am not where I want to be but, I am very much better
+                            than what I used to be. Blockfuse Labs has given me the hope I had lost some years back. I
+                            am already seeing myself as a web3 dev, though JavaScript is still giving me a tough time. I
+                            am no longer settling for less, I will give it all it takes. Thank you @teamBlockfuseLabs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!-- slide 11 -->
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black border lg:h-[15pc]  border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <!-- Height increased here to h-80 -->
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc]  h-80 md:h-auto">
+                        <img src="./image/Ch3fdev.jpg" alt="Chris Williams" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">04/19/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Marku David Gyuang</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            My experience at Blockfuse labs has been a life changing experience, nothing short of
+                            Amazing. From the quality of knowledge being taught, to participating in real life projects
+                            and having the opportunity to learn from the best mentors and other brilliant minds in the
+                            community,Blockfuse Labs has really impacted my life and career as a developer (for good).
+                    </div>
+                </div>
+            </div>
+            <!-- slide 12 -->
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black border lg:h-[15pc]  border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <!-- Height increased here to h-80 -->
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc]  h-80 md:h-auto">
+                        <img src="./image/timothy orogy.jpg" alt="Chris Williams" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">04/19/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Timothy Ogory</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            First let me start by saying how grateful I am to blocfuse labs. Before blocfuse labs I have
+                            little or no knowledge on web2 and the tech world. But since I enrolled into their web2 to
+                            web3 boot camp it has been helpful. They gave us access to good instructors and mentors, on
+                            hand lessons and practice, tech meetups. Blocfuse made me feel like I am a senior developer
+                            even though I am still on
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="slide hidden">
+                <div
+                    class="testimonial-card flex flex-col md:flex-row bg-black border lg:h-[15pc]  border-purple-500 shadow-lg max-w-4xl mx-auto overflow-hidden">
+                    <!-- Height increased here to h-80 -->
+                    <div class="testimonial-image flex-shrink-0 md:w-56 w-full lg:h-[15pc]  h-80 md:h-auto">
+                        <img src="./image/endi john.jpg" alt="Chris Williams" class="object-cover w-full h-full">
+                    </div>
+                    <div class="testimonial-content flex flex-col justify-center text-white p-6">
+                        <span class="testimonial-date text-gray-400 text-sm mb-2">04/19/2024</span>
+                        <p class="testimonial-name text-xl font-semibold mb-3">Sendi John</p>
+                        <p class="testimonial-text text-gray-300 leading-relaxed">
+                            I am thoroughly impressed with BlockfuseLabs commitment to teaching and strengthening my
+                            coding skills! The past months has been an incredible journey for me at blockfuse, filled
+                            with engaging workshops(hands on code), insightful training sessions, and great mentorship.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button
+            class="slider-arrow prev-arrow absolute left-4 top-1/2 transform -translate-y-1/2 w-10 h-10 bg-purple-600 flex items-center justify-center cursor-pointer text-white text-2xl hover:bg-purple-700 transition duration-300">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button
+            class="slider-arrow next-arrow absolute right-4 top-1/2 transform -translate-y-1/2 w-10 h-10 bg-purple-600 flex items-center justify-center cursor-pointer text-white text-2xl hover:bg-purple-700 transition duration-300">
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <div class="slider-dots flex justify-center space-x-3 mt-8">
+        </div>
+    </section>
+
+
+    <section class="">
+        <p class="text-center text-3xl font-semibold lg:mt-10">Our Partners</p>
+        <div class="grid grid-cols-3 lg:gap-0 gap-4 lg:px-0 px-7 lg:ml-[13pc] ml-4 mt-5 lg:mt-20">
+            <p class="lg:text-[23px] font-semibold"><img src="./image/download.svg" alt=""
+                    class="lg:w-32 w-16 hover:scale-105 hover:duration-700"> HackMD</p>
+            <img src="./image/Ethereum-Foundation-re8W1jB1.png" alt=""
+                class="lg:w-72 lg:-ml-10 lg:mt-0 mt-5 hover:scale-105 hover:duration-700">
+            <img src="./image/Base_Network_Logo-CkqbCHyg.png" alt=""
+                class="lg:w-32 w-10 lg:mt-0 mt-5 ml-5 hover:scale-105 lg:ml-7 hover:duration-700">
+        </div>
+    </section>
+
+    <section class="text-center mt-32 ">
+        <p class="text-3xl font-semibold">Join the next cohort</p>
+        <p class="lg:px-[8em] px-[2.4em] mt-5 text-lg font-medium text-gray-400">Step into the future of blockchain with
+            Blockfuse Labs! Our upcoming cohort offers hands-on training, expert mentorship, and a vibrant community to
+            help you build and thrive in Web3. Secure your spot and start your journey today!</p>
+        <p class="lg:mt-9 mt-7 text-xl text-gray-400">Start Your Journey Today</p>
+        <button class="text-center mt-4 lg:mt-3 bg-gradient-to-r from-purple-600 px-24 py-2 to-purple-400">Apply now <i
+                class="fa-solid fa-arrow-right "></i></button>
+    </section>
+
+    <section class="lg:mt-48 mt-44">
+        <p class="text-3xl font-semibold text-center">FAQ's</p>
+        <p class="text-center lg:mt-4 mt-3 lg:px-64 px-9 font-semibold text-gray-400 text-lg">Everything you need to
+            know about Blockfuse Labs! Can’t find the answer you’re looking for? Please chat with our friendly team, or
+            <a href="" class="text-purple-600 underline">reach out to us on our Telegram channel here.</a>
+        </p>
+    </section>
+
+
+    <main class="lg:mt-20 mt-16" id="accordion">
+        <!-- quet1 -->
+        <section class="">
+            <div class="lg:px-20 px-3">
+                <button id="btn1"
+                    class="w-full flex items-center justify-between text-left px-4 py-2 text-xl font-semibold">What is
+                    Blockfuse Lab?<i class="fa-solid fa-plus"></i></button>
+                <div id="box1" class="lg:px-10 py-2 hidden text-xl text-gray-400 lg:ml-3 ml-6 lg:mt-3">Blockfuse Labs is
+                    a
+                    tech hub dedicated to empowering individuals with skills in blockchain development. We offer FREE
+                    hands-on training, mentorship, and resources to help aspiring developers transition from Web2 to
+                    Web3, while also fostering innovation through product development.</div>
+            </div>
+            <div
+                class="h-[1px] w-[22.1pc] mt-6 ml-7 lg:mt-4 lg:w-[72.1pc] lg:ml-24 bg-gradient-to-r from-purple-500 to-pink-500">
+            </div>
+        </section>
+
+        <!-- quet2 -->
+        <section class="mt-4">
+            <div class="lg:px-20 px-3">
+                <button id="btn2"
+                    class="w-full flex items-center justify-between text-left px-4 py-2 text-xl font-semibold">Who can
+                    join
+                    Blockfuse Lab cohort?<i class="fa-solid fa-plus"></i></button>
+                <div id="box2" class="lg:px-10 py-2 hidden text-xl text-gray-400 lg:ml-3 ml-6 lg:mt-3">Anyone with a
+                    passion for learning, a curiosity about blockchain technology, and a commitment to personal and
+                    professional growth can apply. Whether you're a beginner or an experienced developer looking to
+                    enhance your skills, we welcome you!</div>
+            </div>
+            <div
+                class="h-[1px] w-[22.1pc] mt-6 ml-7 lg:mt-4 lg:w-[72.1pc] lg:ml-24 bg-gradient-to-r from-purple-500 to-pink-500">
+            </div>
+        </section>
+        <!-- quet3 -->
+        <section class="mt-4">
+            <div class="lg:px-20 px-3">
+                <button id="btn3"
+                    class="w-full flex items-center justify-between text-left px-4 py-2 text-xl font-semibold">What
+                    program does
+                    Blockfuse Lab offer?<i class="fa-solid fa-plus"></i></button>
+                <div id="box3" class="lg:px-10 py-2 hidden text-xl text-gray-400 lg:ml-3 ml-6 lg:mt-3">Blockfuse Labs
+                    offers two main programs: <br>
+                    <span class="text-bold text-white">Web2 to Web3 Preparatory Bootcamp</span><br>
+                    Designed for beginners with no coding experience, this program teaches Web2 essentials like HTML,
+                    CSS, JavaScript, React, and Node.js to build a strong foundation for Web3 development <br>
+                    <span class="text-semibold text-white">Web3 Bootcamp</span><br>
+                    Tailored for experienced Web2 developers, this program focuses on mastering blockchain technologies,
+                    working on real-world Web3 projects, and gaining mentorship from industry experts.
+                    Whether you’re starting from scratch or looking to level up, we have a program for you!
+                </div>
+            </div>
+            <div
+                class="h-[1px] w-[22.1pc] mt-6 ml-7 lg:mt-4 lg:w-[72.1pc] lg:ml-24 bg-gradient-to-r from-purple-500 to-pink-500">
+            </div>
+        </section>
+        <!-- quet4 -->
+        <section class="mt-4">
+            <div class="lg:px-20 px-3">
+                <button id="btn4"
+                    class="w-full flex items-center justify-between text-left px-4 py-2 text-xl font-semibold">How do i
+                    enroll in a
+                    Blockfuse Lab cohort?<i class="fa-solid fa-plus"></i></button>
+                <div id="box4" class="lg:px-10 py-2 hidden text-xl text-gray-400 lg:ml-3 ml-6 lg:mt-3">Enrollment is
+                    easy! Visit our official website and follow the application process. Keep an eye on announcements
+                    for open registrations and deadlines. <a href="" class="underline text-purple-500">Click here</a> to
+                    apply.</div>
+            </div>
+            <div
+                class="h-[1px] w-[22.1pc] mt-6 ml-7 lg:mt-4 lg:w-[72.1pc] lg:ml-24 bg-gradient-to-r from-purple-500 to-pink-500">
+            </div>
+        </section>
+        <!-- quet5 -->
+        <section class="mt-4">
+            <div class="lg:px-20 px-3">
+                <button id="btn5"
+                    class="w-full flex items-center justify-between text-left px-4 py-2 text-xl font-semibold">How can
+                    Blockfuse Labs help me with my carrer?<i class="fa-solid fa-plus"></i></button>
+                <div id="box5" class="lg:px-10 py-2 hidden text-xl text-gray-400 lg:ml-3 ml-6 lg:mt-3">Blockfuse Labs is
+                    a
+                    tech hub dedicated to empowering individuals with skills in blockchain development. We offer FREE
+                    hands-on training, mentorship, and resources to help aspiring developers transition from Web2 to
+                    Web3, while also fostering innovation through product development.</div>
+            </div>
+            <div
+                class="h-[1px] w-[22.1pc] mt-6 ml-7 lg:mt-4 lg:w-[72.1pc] lg:ml-24 bg-gradient-to-r from-purple-500 to-pink-500">
+            </div>
+        </section>
+        <!-- quet6 -->
+        <section class="mt-4">
+            <div class="lg:px-20  px-3">
+                <button id="btn6"
+                    class="w-full flex items-center justify-between text-left px-4 py-2 text-xl font-semibold">is there
+                    a community i can join? <i class="fa-solid fa-plus"></i></button>
+                <div id="box6" class="lg:px-10 py-2 hidden text-xl text-gray-400 lg:ml-3 ml-6 lg:mt-3">Absolutely!
+                    Blockfuse Labs has a vibrant and supportive community where members collaborate, learn, and grow
+                    together. You can join our <a href="" class="underline text-purple-500">Telegram Group here,</a>
+                    participate in meetups, and become part of a thriving network of developers and tech enthusiasts.
+                </div>
+            </div>
+            <div
+                class="h-[1px] w-[22.1pc] mt-6 ml-7 lg:mt-4 lg:w-[72.1pc] lg:ml-24 bg-gradient-to-r from-purple-500 to-pink-500">
+            </div>
+        </section>
+    </main>
+
+
+
+    <section class="text-center mt-32 bg-[#201F24] pt-6 pb-5">
+        <p class="text-2xl font-medium">Subscribe to Our Newsletter</p>
+        <p class="text-xl text-gray-400 font-semibold mt-3">Stay ahead in the world of blockchain! Get the latest
+            updates, insights, <br class="lg:block hidden">and exclusive resources from BlockTate Labs delivered
+            straight to your inbox. Don't miss out—subscribe today!</p>
+        <input type="email" name="" id="emailInput" placeholder="Enter Your Email here"
+            class="bg-gray-800 lg:w-[48pc] mt-7 lg:h-12 font-semibold w-[23.5pc] h-9     text-gray-400 px-6 focus:outline-none"><br>
+        <button id="emailBtn"
+            class="text-center lg:px-7  px-16 lg:w-[48pc] w-[23.5pc] h-9 font-semibold  mt-2 bg-gradient from-purple-600 to bg-purple-400">Subscribe</button>
+        <p class="text-center lg:mt-5">Your Email is: <span id="email"
+                class="font-semibold text-gray-400 text-lg"></span></p>
+    </section>
+
+    <section class="text-center mt-28 ">
+        <p class="text-2xl font-medium">Join Our Community</p>
+        <p class="font-semibold text-gray-400">Become part of a thriving network of blockchain enthusiasts and
+            professionals.</p>
+        <div class="p-3 lg:ml-[41pc] ml-[11pc] lg:mt-7 mt-4 w-fit rounded-full  border border-purple-500""><img src="
+            ./image/blockfuse-communityBgIWHfHT (1).png" alt="" class="mx-auto w-7"></div>
+    </section>
+
+
+
+    <div class="lg:mt-0 mt-10 lg:ml-56">
+
+        <div class="flex gap-4 overflow-x-auto p-4">
+            <!-- Each image -->
+            <div class="w-24 h-24 rounded-full border-2 border-purple-500 overflow-hidden flex-shrink-0 ">
+                <img src="./image/Ellipse 12-1-DkzUjALA.png" alt="Member 1" class="w-full h-full object-cover">
+            </div>
+
+            <div class="w-24 h-24 rounded-full border-2 border-purple-500 overflow-hidden flex-shrink-0 ">
+                <img src="./image/Ellipse 12-3-BgiXfLUR.png" alt="Member 2" class="w-full h-full object-cover">
+            </div>
+
+            <div class="w-24 h-24 rounded-full border-2 border-purple-500 overflow-hidden flex-shrink-0">
+                <img src="./image/Ellipse 12-4-BGhtWSCL.png" alt="Member 3" class="w-full h-full object-cover">
+            </div>
+
+            <div class="w-24 h-24 rounded-full border-2 border-purple-500 overflow-hidden flex-shrink-0">
+                <img src="./image/Ellipse 12-5-CZ1m4uKZ (1).png" alt="Member 4" class="w-full h-full object-cover">
+            </div>
+
+            <div class="w-24 h-24 rounded-full border-2 border-purple-500 overflow-hidden flex-shrink-0">
+                <img src="./image/Ellipse 12-7-BKJ1axAK.png" alt="Member 5" class="w-full h-full object-cover">
+            </div>
+
+
+            <div class="w-24 h-24 rounded-full border-2 border-purple-500 overflow-hidden flex-shrink-0">
+                <img src="./image/Ellipse 9-DG-LHMxj.png" alt="" class="w-full h-full object-cover">
+            </div>
+
+            <div class="w-24 h-24 rounded-full border-2 border-purple-500 overflow-hidden flex-shrink-0">
+                <img src="./image/img16-min-BjkmCmPX.jpg" alt="" class="w-full h-full object-cover">
+            </div>
+
+            <div class="w-24 h-24 rounded-full border-2 border-purple-500 overflow-hidden flex-shrink-0">
+                <img src="./image/Ellipse 12-2-BPc7v3Tp.png" alt="" class="w-full h-full object-cover">
+            </div>
+
+            <!-- Add more images as needed -->
+        </div>
+
+    </div>
+
+    <div class="lg:flex lg:gap-4 mt-16 lg:ml-[30pc] lg:mt-20 text-center">
+        <p class="text-gray-400 font-semibold text-lg lg:mt-1.5">Connect with us on Telegram</p><br class="lg:hidden">
+        <button
+            class="text-center lg:ml-0 ml-28 -mt-4 px-4 lg:mt-0 bg-gradient-to-r from-purple-600 lg:px-10 py-2 flex items-center to-purple-400">Join
+            Our Community <i class="fa-solid fa-arrow-right "></i></button>
+    </div>
+
+
+    <hr class="lg:mt-20 mt-16">
+    <footer class="lg:mt-10 mt-7 lg:px-10 text-center lg:text-start md:text-start">
+        <img src="./image/blockfuse-logo-BgIWHfHT.png" alt="" class="w-10 lg:ml-24 lg:mx-0 mx-auto">
+        <p class=" text-gray-400 font-semibold text-lg lg:mt-2">support@blockfuselabs.com</p>
+        <div class="lg:flex items-center lg:text-start text-center gap-3 lg:mt-8 mt-10">
+            <ul class="flex text-lg lg:ml-0 ml-6  text-gray-400 font-medium gap-3 items-center">
+                <li class=""><a href="" class="">Home</a></li>
+                <li class=""><a href="" class="">About Us</a></li>
+                <li class=""><a href="" class="">Team</a></li>
+                <li class=""><a href="" class="">Bootcamps</a></li>
+                <li class=""><a href="" class="">Events</a></li><br class="lg:hidden block">
+            </ul>
+
+            <ul class="flex text-lg lg:ml-0 ml-10  text-gray-400 font-medium gap-3 items-center">
+                <li class=""><a href="" class="">Alumni</a></li>
+                <li class=""><a href="" class="">Blog</a></li>
+                <li class=""><a href="" class="">Open Source</a></li>
+                <li class=""><a href="" class="">Contact Us</a></li>
+            </ul>
+            <div class="lg:ml-96">
+
+                <button class="text-white border border-purple-500 px-14 py-2 lg:mt-0 mt-3 bg-black">Donate</button>
+            </div>
+        </div>
+
+
+        <section
+            class="lg:w-[90%] lg:flex items-center justify-between lg:px-3 py-2 bg-neutral-800 lg:ml-12 lg:mt-10 shadow-xl mt-5">
+            <div class="">
+                <a href="" class="hover:text-purple-900 hover:duration-700 text-2xl"><i
+                        class="fa-brands fa-facebook"></i></a>
+                <a href="" class="hover:text-purple-900 hover:duration-700 text-2xl"><i
+                        class="fa-brands fa-twitter"></i></a>
+                <a href="" class="hover:text-purple-900 hover:duration-700 text-2xl"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="" class="hover:text-purple-900 hover:duration-700 text-2xl"><i
+                        class="fa-brands fa-youtube"></i></a>
+            </div>
+
+            <div class="lg:flex lg:gap-3 items-center lg:mt-0 mt-3">
+                <a href="" class="text-neutral-500 lg:-ml-1">Privacy Policy</a> | <a href=""
+                    class="text-neutral-500 lg:ml-1">Terms and Condition</a>
+                <p class="text-neutral-700">All Copyright (C) 2024 Reserved</p>
+            </div>
+        </section>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>
